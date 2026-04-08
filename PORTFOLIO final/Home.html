@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="style.css">
+  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>My Portfolio</title>
+</head>
+<body>
+  <div class="main">
+    <div class="navbar">
+      
+      <img src="CEIT_logo.jpg" class="logo">
+      
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+          <li><a href="About Me.html">About Me</a></li>
+            <li><a href="Projects.html">My Projects</a></li>
+              <li><a href="Contact Me.html">Contact Me</a></li>
+      </ul>
+    </div>
+    
+    <div class="info">
+      <h1>Hi!!, I'm</h1>
+      <h2 id="editable"><span>J</span>hondel <span>B</span>atulan</h2><br>
+      <button onclick="makeEditable()">Edit</button>
+      <br>
+
+      <script>
+       function makeEditable() {
+        document.getElementById("editable").contentEditable = "true";
+       }
+
+      </script>
+
+      <p>I am a Web Developer<br>
+        HTML, CSS, PHP, PYTHON, JAVASCRIPT<br>
+        I am willing to work in any company that needs a<br>
+        Web Developer.
+        
+      </p>
+    </div>
+    
+    <div class="picture">
+      <img src="paps.jpg" width="30%" height="60%">
+    </div>
+    
+    
+  </div>
+</body>
+</html>

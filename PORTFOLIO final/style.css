@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+  }
+  
+  .main{
+    width: 100%;
+    background: url('bg.jpg');
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    position: relative;
+    font-family: sans-serif;
+  }
+  
+  .navbar{
+    width: 86%;
+    display: flex;
+    margin: auto;
+    padding: 15px 0;
+    align-items: center;
+    justify-content: space-between;
+    
+  }
+  
+  .navbar .logo{
+    width: 5%;
+    height: 5%;
+    margin-left: -10px;
+    cursor: pointer;
+  }
+  
+  ul{
+    margin-top: -2px;
+  }
+  
+  ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px 16px;
+  }
+  
+  ul li a{
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+  }
+  
+  ul li a:hover{
+    color: white;
+  }
+  
+  .info{
+    margin-top: 50px;
+    margin-left: 30px;
+  }
+  
+  .info h1{
+    font-size: 50px;
+  }
+  
+  .info h2{
+    font-size: 75px;
+  }
+  
+  .info p{
+    margin: 10px;
+    margin-left: -1px;
+    font-size: 22px;
+    letter-spacing: 2px;
+    line-height: 30px;
+  }
+  
+  .picture{
+    position: absolute;
+    height: 85%;
+    width: 110%;
+    left: 800px;
+    bottom: 1%;
+    opacity: 0.7;
+    animation: slideIn 2s ease-out;
+  }
+  
+  
+  span{
+    color: orangered;
+  }
+  
+  footer{
+    text-align: center;
+    margin-top: 300px;
+    letter-spacing: 2px;
+    line-height: 30px;
+  }
+  
+  footer a{
+    text-decoration: none;
+  }
+  
+  @keyframes slideIn {
+      from {
+          transform: translateX(-100%);
+          opacity: 0.7;
+      }
+      to {
+          transform: translateX(0%);
+          opacity: 0.7;
+      }
+  }
+  
+  .about-info{
+    margin-top: 40px;
+    margin-left: 40px;
+    font-family: sans-serif;
+  }
+  
+  .about-info h1{
+    font-size: 20px;
+  }
+  
+  .about-info p{
+    font-size: 15px;
+    font-family: Times New Roman;
+    line-height: 30px;
+  }
+  
+  .Education{
+    list-style: disc;
+  }
+  
+  .Education li{
+    font-size: 15px;
+    line-height: 30px;
+    margin-left: 10px;
+  }
+  
+  .Skills{
+    list-style: disc;
+  }
+  
+  .Skills li{
+    font-size: 15px;
+    line-height: 30px;
+    margin-left: 10px;
+  }
+  
+  .projects-container{
+    margin-top: 40px;
+    margin-left: 40px;
+    font-family: sans-serif;
+  }
+  
+  .projects-container h1{
+    font-size: 30px;
+  }
+  
+  .projects-container p{
+    font-size: 23px;
+    font-family: Times New Roman;
+    line-height: 50px;
+    opacity: 0.5;
+  }
+  
+  .contact-info{
+    margin-top: 40px;
+    margin-left: 40px;
+    font-family: sans-serif;
+  }
+  
+  .contact-info h1{
+    font-size: 60px;
+  }
+  
+  .contact-info p{
+    height: 100%;
+    width: 100%;
+    padding: 5px;
+    font-size: 20px;
+  }
+
+  .footer{
+    background-color: skyblue;
+  }
